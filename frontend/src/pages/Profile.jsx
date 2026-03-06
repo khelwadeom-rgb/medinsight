@@ -36,7 +36,7 @@ const Profile = () => {
         try {
             const token = localStorage.getItem('medinsight_token');
             const { data } = await axios.put(
-                'http://localhost:5000/api/profile',
+                "https://medinsight-tqg6.onrender.com/api/profile",
                 {
                     bloodGroup: formData.bloodGroup,
                     emergencyContact: formData.emergencyContact

@@ -16,7 +16,7 @@ const XrayUpload = () => {
         try {
             const token = localStorage.getItem('medinsight_token');
             const response = await axios.post(
-                'http://localhost:5000/api/xray/analyze',
+                'https://medinsight-tqg6.onrender.com/api/xray/analyze',
                 formData,
                 {
                     headers: {

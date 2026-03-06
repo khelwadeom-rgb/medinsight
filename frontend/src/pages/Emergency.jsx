@@ -12,7 +12,7 @@ const Emergency = () => {
     useEffect(() => {
         const fetchEmergencyData = async () => {
             try {
-                const response = await axios.get(`http://localhost:5000/api/report/emergency/${id}`);
+                const response = await axios.get("https://medinsight-tqg6.onrender.com/api/report/emergency/${id}");
                 setData(response.data);
             } catch (err) {
                 setError(err.response?.data?.error || 'Failed to load emergency data');

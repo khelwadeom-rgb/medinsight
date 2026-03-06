@@ -18,7 +18,7 @@ const History = () => {
                     }
                 };
 
-                const { data } = await axios.get('http://localhost:5000/api/report/history', config);
+                const { data } = await axios.get("https://medinsight-tqg6.onrender.com/api/report/history", config);
                 setReports(data);
             } catch (err) {
                 setError(err.response?.data?.error || 'Failed to fetch history');
